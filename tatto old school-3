@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Segunda Página</title>
+</head>
+
+<body>
+
+    <h1 align="center">Detalle</h1>
+
+    <table align="center">
+        <tr>
+            <td>
+                <img src="imagen_grande.jpg" width="300">
+            </td>
+
+            <td width="400">
+                <p>
+                    Aquí va el texto que quieres que aparezca al lado de la imagen.
+                    Puedes escribir toda la información que necesites.
+                </p>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+    <center>
+        <a href="index.html">Volver a la página principal</a>
+    </center>
+
+</body>
+</html>

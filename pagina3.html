@@ -1,0 +1,53 @@
+<! DOCTYPE HTML>
+<HTML lang=“es”>
+<HEAD> 
+<TITLE> p&aacute;gina3 </TITLE> 
+</HEAD>
+    
+<BODY> 
+ <video src="video_1.mp4" id="vi" width="60%"  autoplay="true" controls>
+    </video>
+    <br>
+    <br>
+    <button onclick="velocidad(0)" type="button">pausa</button>
+    <button onclick="velocidad(1)" type="button">play</button>
+    <button onclick="velocidad(0.5)" type="button">x 1/2</button>
+    <button onclick="velocidad(2)" type="button">x 2</button>
+    <button onclick="velocidad(4)" type="button">x 4</button>
+    
+    <button onclick="sonido(true)" type="button"> sonido_off </button>
+    <button onclick="sonido(false)" type="button"> sonido_on </button> 
+    
+    <button onclick="pantalla()" type="button"> pantalla completa </button>
+    
+    <form action="" name="form_vel" onsubmit="leer_vel(); return false">
+    <input type="text" size="4" value="1" name="numero">
+    <input type="submit" value="velocidad">
+    </form>
+    <script>
+    var video=document.getElementById('vi');
+        
+        function pantalla()
+        {  
+            video.requestFullscreen();
+        }
+            
+        function sonido(cc)
+        {
+            video.muted=cc;
+        }
+        
+       
+        function leer_vel()
+        {
+            var aa=form_vel.numero.value;
+            velocidad(Number(aa));
+        }
+        function velocidad(v)
+        {
+            
+            video.playbackRate=v;
+        }
+    </script>
+</BODY> 
+</HTML>
